@@ -4,6 +4,7 @@
 
 * Require Python 3.11 or later; CI now tests 3.11 and 3.14
 * `backup_project_directory` no longer writes helper files into the live project directory; `project-metadata.json` and `.project-name.json` are added to the archive from memory, and stale copies are skipped ([#359](https://github.com/brightway-lca/brightway2-io/issues/359))
+* A failed `restore_project_directory` now switches back to the original project and removes the half-created target project, so a retry works ([#356](https://github.com/brightway-lca/brightway2-io/issues/356))
 
 ## 0.9.17 (2026-04-26)
 
